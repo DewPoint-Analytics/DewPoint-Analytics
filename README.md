@@ -3,7 +3,7 @@
        alt="A snow-white hijab ripples in the wind above a misty coast at dawn">
 </p>
 
-<h1 align="center">∞ DewPoint Analytics</h1>
+<h1 align="center">∞ DewPoint Analytics ∞</h1>
 
 <p align="center">
   ✨ Stardust trying to compile the universe’s source code. 🌌
