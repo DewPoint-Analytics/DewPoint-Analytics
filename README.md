@@ -21,7 +21,7 @@
   <a href="https://github.com/DewPoint-Analytics?tab=repositories"><img alt="Browse all projects" src="https://img.shields.io/badge/All_Projects-52439A?style=for-the-badge"></a>
 </p>
 
----
+<img src="./assets/snowfall.gif" alt="" width="100%">
 
 ## Hexlah
 
@@ -48,7 +48,7 @@ across household income, poverty, population density, and economic activity.
 <sub>Built with real data from the Department of Statistics Malaysia (DOSM)
 and Andrej Karpathy’s original <a href="https://karpathy.ai/usaciv/">USACiv renderer</a>.</sub>
 
----
+<img src="./assets/snowfall.gif" alt="" width="100%">
 
 ## Coffee Strategy App
 
@@ -59,7 +59,7 @@ affects cumulative profit over five simulated years.
 
 [![Explore the Coffee Strategy App](https://img.shields.io/badge/Explore_the_Coffee_Strategy_App-9A541D?style=for-the-badge)](https://github.com/DewPoint-Analytics/coffee-strategy-dashboard)
 
----
+<img src="./assets/snowfall.gif" alt="" width="100%">
 
 ## What I work with
 
@@ -71,3 +71,5 @@ affects cumulative profit over five simulated years.
   <img alt="AI" src="https://img.shields.io/badge/AI-A32669?style=for-the-badge">
   <img alt="Machine Learning" src="https://img.shields.io/badge/Machine_Learning-8C5300?style=for-the-badge">
 </p>
+
+<img src="./assets/snowfall.gif" alt="" width="100%">
