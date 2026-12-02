@@ -5,35 +5,61 @@
 
 <h1 align="center">∞ DewPoint Analytics ∞</h1>
 
+<h3 align="center">I make data playable.</h3>
+
 <p align="center">
   ✨ Stardust trying to compile the universe’s source code. 🌌
   <br>
-  <strong>I make data playable.</strong> · PhD-bound 🎓
+  PhD-bound 🎓
 </p>
 
 <p align="center"><em>“Beautiful things don’t ask for attention.”</em></p>
 
-## 🌍 Hexlah
+<p align="center">
+  <a href="#hexlah"><img alt="Jump to Hexlah" src="https://img.shields.io/badge/Explore_Hexlah-087E83?style=for-the-badge"></a>
+  <a href="#coffee-strategy-app"><img alt="Jump to Coffee Strategy App" src="https://img.shields.io/badge/Coffee_Strategy_App-9A541D?style=for-the-badge"></a>
+  <a href="https://github.com/DewPoint-Analytics?tab=repositories"><img alt="Browse all projects" src="https://img.shields.io/badge/All_Projects-52439A?style=for-the-badge"></a>
+</p>
 
-**What if you could explore the United States as a Civilization-style map built from real data?**
+---
 
-Hexlah brings 31 real-world data sources together on a single 25 km hex grid.
-GDP becomes gold yield, local industries shape city districts, and the people
-who work there become the city’s citizens.
+## Hexlah
 
-Switch between **19 map lenses** or zoom into **524 metro areas** to see how
-the same place looks when you measure something different.
+### 🇲🇾 What if you could explore Malaysia’s economy like a strategy map?
 
-<!-- Add a clickable Hexlah screenshot and a Play Hexlah link here once you have the public URL. -->
+<!--
+When your map preview is ready, upload it as hexlah-preview.gif beside README.md.
+Paste the two lines below outside this comment and replace YOUR_HEXLAH_URL with the live link.
 
-## ☕ Coffee Strategy App
+[![Hexlah map switching between data lenses across Malaysia](./hexlah-preview.gif)](YOUR_HEXLAH_URL)
+[![Play Hexlah](https://img.shields.io/badge/Play_Hexlah-087E83?style=for-the-badge)](YOUR_HEXLAH_URL)
+-->
 
-**How would you grow a coffee business over five simulated years?**
+Pan from **Peninsular Malaysia to Sabah and Sarawak**. Hover over a hex to
+see its district, then switch lenses to watch the country change colour
+across household income, poverty, population density, and economic activity.
 
-Explore how pricing, staffing, and expansion decisions affect cumulative
-profit in an interactive business simulation.
+| **1,284** | **10 km** | **160** | **41** | **14** |
+| :---: | :---: | :---: | :---: | :---: |
+| Malaysian hexes | Tile radius | Districts | Data lenses | Seaports |
 
-[Explore the Coffee Strategy App →](https://github.com/DewPoint-Analytics/coffee-strategy-dashboard)
+**Coverage** · 13 states and 3 federal territories
+
+<sub>Built with real data from the Department of Statistics Malaysia (DOSM)
+and Andrej Karpathy’s original <a href="https://karpathy.ai/usaciv/">USACiv renderer</a>.</sub>
+
+---
+
+## Coffee Strategy App
+
+### ☕ Five simulated years. How would you grow your coffee business?
+
+Change pricing, staffing, and expansion decisions to see how each strategy
+affects cumulative profit over five simulated years.
+
+[![Explore the Coffee Strategy App](https://img.shields.io/badge/Explore_the_Coffee_Strategy_App-9A541D?style=for-the-badge)](https://github.com/DewPoint-Analytics/coffee-strategy-dashboard)
+
+---
 
 ## What I work with
 
@@ -45,5 +71,3 @@ profit in an interactive business simulation.
   <img alt="AI" src="https://img.shields.io/badge/AI-A32669?style=for-the-badge">
   <img alt="Machine Learning" src="https://img.shields.io/badge/Machine_Learning-8C5300?style=for-the-badge">
 </p>
-
-[Browse all DewPoint Analytics projects →](https://github.com/DewPoint-Analytics?tab=repositories)
