@@ -28,8 +28,6 @@
   <img alt="SQL" src="https://img.shields.io/badge/SQL-007C70?style=for-the-badge"><br>
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black"><br>
   <img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white"><br>
-  <img alt="Databricks" src="https://img.shields.io/badge/Databricks-B33223?style=for-the-badge&amp;logo=databricks&amp;logoColor=white"><br>
-  <img alt="Data Engineering" src="https://img.shields.io/badge/Data_Engineering-4B42B4?style=for-the-badge"><br>
-  <img alt="AI" src="https://img.shields.io/badge/AI-A32669?style=for-the-badge"><br>
-  <img alt="Machine Learning" src="https://img.shields.io/badge/Machine_Learning-8C5300?style=for-the-badge">
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-C62D42?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white"><br>
+  <img alt="D3.js" src="https://img.shields.io/badge/D3.js-A84012?style=for-the-badge&amp;logo=d3&amp;logoColor=white">
 </p>
