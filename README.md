@@ -13,7 +13,7 @@
   PhD-bound 🎓
 </p>
 
-<p align="center"><em>“Beautiful things don’t ask for attention.”</em></p>
+<p align="center"><em>“Beautiful things don’t seek attention.”</em></p>
 
 <p align="center">
   <a href="#hexlah"><img alt="Jump to Hexlah" src="https://img.shields.io/badge/Explore_Hexlah-087E83?style=for-the-badge"></a>
