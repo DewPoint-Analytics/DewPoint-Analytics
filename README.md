@@ -1,6 +1,6 @@
 <p align="center">
-  <img src="./akinodew-snowfall-banner.gif" width="100%"
-       alt="Snow falls over a misty coast as a white hijab ripples in the wind.">
+  <img src="./akinodew-wind-and-waves.gif" width="100%"
+       alt="A white hijab ripples in the wind above a misty coast at dawn">
 </p>
 
 <h1 align="center">∞ DewPoint Analytics ∞</h1>
