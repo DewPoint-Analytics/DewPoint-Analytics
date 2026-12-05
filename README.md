@@ -35,7 +35,7 @@
       <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=black">
     </td>
     <td align="center" valign="middle">
-      <img src="./assets/atom-orbit.gif" width="340"
+      <img src="./assets/atom.gif" width="340"
            alt="Animated atom with yellow particles orbiting a blue and yellow nucleus">
     </td>
   </tr>
