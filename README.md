@@ -13,12 +13,11 @@
   PhD-bound 🎓
 </p>
 
-<p align="center"><em>“Beautiful things don’t seek attention.”</em></p>
-
 <p align="center">
   <a href="https://dewpoint-analytics.github.io/hexlah/"><img alt="Explore Hexlah" src="https://img.shields.io/badge/Explore_Hexlah-087E83?style=for-the-badge"></a>
   <a href="https://dewpoint-analytics.github.io/coffee-strategy-app/"><img alt="Open Coffee Strategy App" src="https://img.shields.io/badge/Open_Coffee_Strategy_App-9A541D?style=for-the-badge"></a>
   <a href="https://github.com/DewPoint-Analytics?tab=repositories"><img alt="All Projects" src="https://img.shields.io/badge/All_Projects-52439A?style=for-the-badge"></a>
+  <a href="https://akinodew.github.io/"><img alt="Visit My Website" src="https://img.shields.io/badge/Visit_My_Website-294C66?style=for-the-badge"></a>
 </p>
 
 ## What I work with
