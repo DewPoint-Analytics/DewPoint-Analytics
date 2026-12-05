@@ -19,7 +19,6 @@
   <a href="https://dewpoint-analytics.github.io/hexlah/"><img alt="Explore Hexlah" src="https://img.shields.io/badge/Explore_Hexlah-087E83?style=for-the-badge"></a>
   <a href="https://dewpoint-analytics.github.io/coffee-strategy-app/"><img alt="Open Coffee Strategy App" src="https://img.shields.io/badge/Open_Coffee_Strategy_App-9A541D?style=for-the-badge"></a>
   <a href="https://github.com/DewPoint-Analytics?tab=repositories"><img alt="All Projects" src="https://img.shields.io/badge/All_Projects-52439A?style=for-the-badge"></a>
-  <a href="https://github.com/DewPoint-Analytics/myrasa-kpi-dashboard/blob/main/MyRasa%20%E2%80%94%20Pilot%20Scorecard.ipynb"><img alt="Databricks — MyRasa Pilot Scorecard" src="https://img.shields.io/badge/Databricks-B33223?style=for-the-badge&amp;logo=databricks&amp;logoColor=white"></a>
 </p>
 
 ## What I work with
@@ -30,5 +29,6 @@
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black"><br>
   <img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white"><br>
   <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-C62D42?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white"><br>
-  <img alt="D3.js" src="https://img.shields.io/badge/D3.js-A84012?style=for-the-badge&amp;logo=d3&amp;logoColor=white">
+  <img alt="D3.js" src="https://img.shields.io/badge/D3.js-A84012?style=for-the-badge&amp;logo=d3&amp;logoColor=white"><br>
+  <a href="https://github.com/DewPoint-Analytics/myrasa-kpi-dashboard/blob/main/MyRasa%20%E2%80%94%20Pilot%20Scorecard.ipynb"><img alt="Databricks — MyRasa Pilot Scorecard" src="https://img.shields.io/badge/Databricks-B33223?style=for-the-badge&amp;logo=databricks&amp;logoColor=white"></a>
 </p>
