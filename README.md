@@ -23,20 +23,5 @@
 
 ## What I work with
 
-<table>
-  <tr>
-    <td valign="middle">
-      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white"><br>
-      <img alt="SQL" src="https://img.shields.io/badge/SQL-007C70?style=for-the-badge"><br>
-      <img alt="Databricks" src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&amp;logo=databricks&amp;logoColor=black"><br>
-      <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black"><br>
-      <img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white"><br>
-      <img alt="D3.js" src="https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge&amp;logo=d3&amp;logoColor=black"><br>
-      <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=black">
-    </td>
-    <td align="center" valign="middle">
-      <img src="./assets/atom.gif" width="340"
-           alt="Animated atom with yellow particles orbiting a blue and yellow nucleus">
-    </td>
-  </tr>
-</table>
+<img src="./assets/glowatom.gif" width="100%"
+     alt="Python, SQL, Databricks, JavaScript, HTML, D3.js, and Streamlit badges on the left, with a glowing animated atom on the far right">
