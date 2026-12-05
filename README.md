@@ -19,6 +19,7 @@
   <a href="https://dewpoint-analytics.github.io/hexlah/"><img alt="Explore Hexlah" src="https://img.shields.io/badge/Explore_Hexlah-087E83?style=for-the-badge"></a>
   <a href="https://dewpoint-analytics.github.io/coffee-strategy-app/"><img alt="Open Coffee Strategy App" src="https://img.shields.io/badge/Open_Coffee_Strategy_App-9A541D?style=for-the-badge"></a>
   <a href="https://github.com/DewPoint-Analytics?tab=repositories"><img alt="All Projects" src="https://img.shields.io/badge/All_Projects-52439A?style=for-the-badge"></a>
+  <a href="https://github.com/DewPoint-Analytics/myrasa-kpi-dashboard/blob/main/MyRasa%20%E2%80%94%20Pilot%20Scorecard.ipynb"><img alt="Databricks — MyRasa Pilot Scorecard" src="https://img.shields.io/badge/Databricks-B33223?style=for-the-badge&amp;logo=databricks&amp;logoColor=white"></a>
 </p>
 
 ## What I work with
