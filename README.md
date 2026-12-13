@@ -14,11 +14,24 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DewPoint-Analytics/hexlah"><img src="https://img.shields.io/badge/Explore_Hexlah-F2A541?style=for-the-badge" alt="Explore Hexlah"></a>
-  <a href="https://github.com/DewPoint-Analytics/coffee-strategy-app"><img src="https://img.shields.io/badge/Coffee_Strategy_App-E07A3F?style=for-the-badge" alt="Coffee Strategy App"></a>
-  <a href="https://github.com/DewPoint-Analytics?tab=repositories"><img src="https://img.shields.io/badge/All_Projects-B5527A?style=for-the-badge" alt="All projects"></a>
-  <a href="https://akinodew.github.io"><img src="https://img.shields.io/badge/Website-3D3B6E?style=for-the-badge" alt="Website"></a>
+  I turn data into interactive tools such as maps, dashboards and scenario models, so people can explore the numbers for themselves and make better decisions.
 </p>
+
+<p align="center">
+  <a href="https://akinodew.github.io"><img src="https://img.shields.io/badge/View_my_portfolio_→-E07A3F?style=for-the-badge" alt="View my portfolio"></a>
+</p>
+
+---
+
+### On my website
+
+- **Geospatial atlases:** district-level maps that layer income, jobs, education and infrastructure data
+- **Business strategy models:** simulations and scenario tools that test pricing, market entry and break-even decisions
+- **KPI dashboards:** performance reviews built around comparison groups, guardrails and clear go/no-go calls
+
+Every project there includes the question behind it, the approach and a live demo.
+
+> 🛠️ This GitHub is my workshop, where projects get built and tested. Finished work lives on my **[website](https://akinodew.github.io)**.
 
 ---
 
