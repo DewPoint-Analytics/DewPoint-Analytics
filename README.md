@@ -9,7 +9,8 @@
 <h1 align="center">∞ DewPoint Analytics ∞</h1>
 
 <p align="center">
-  <b>I make data playable. - Somewhere between curiosity and computation</b><br>
+  <b>I make data playable.</b><br>
+  <i> Somewhere between curiosity and computation </i><br>
   PhD-bound 🎓
 </p>
 
