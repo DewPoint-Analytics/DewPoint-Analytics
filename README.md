@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="DewPoint-Infinity.gif" alt="INFINITE" width="100%">
+  <img src="DewPoint-Analytics.gif" alt="INFINITE" width="100%">
 </p>
 
 <h1 align="center">∞ DewPoint Analytics ∞</h1>
