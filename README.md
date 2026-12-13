@@ -6,7 +6,7 @@
   <img src="Quiet%20Bay%20at%20Golden%20Dawn.png" alt="Quiet bay at golden dawn" width="100%">
 </p>
 
-<h1 align="center">DewPoint Analytics</h1>
+<h1 align="center">∞ DewPoint Analytics ∞</h1>
 
 <p align="center">
   <b>I make data playable.</b><br>
