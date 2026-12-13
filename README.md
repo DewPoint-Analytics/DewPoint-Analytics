@@ -1,14 +1,16 @@
-<!-- Banner: keep your sunset image, it matches your sunflower avatar. Update the path to wherever it lives in this repo. -->
 <p align="center">
-  <img src="assets/banner.png" alt="Sunset over a mountain lake" width="100%">
+  <img src="assets/snowfall.gif" alt="Snowfall" width="100%">
+</p>
+
+<p align="center">
+  <img src="Quiet%20Bay%20at%20Golden%20Dawn.png" alt="Quiet bay at golden dawn" width="100%">
 </p>
 
 <h1 align="center">DewPoint Analytics</h1>
 
 <p align="center">
   <b>I make data playable.</b><br>
-  Interactive maps, models and dashboards you can poke at yourself.<br>
-  Based in Singapore · PhD-bound 🎓
+  PhD-bound 🎓
 </p>
 
 <p align="center">
@@ -20,22 +22,12 @@
 
 ---
 
-### Recently built
-
-- **Hexlah:** a hex atlas of all 160 districts in Malaysia, styled like a strategy game, with 41 data lenses
-- **Coffee Strategy App:** 15 runs, $12.5M and one stubborn student-campus café
-- **RyanAir Dashboard:** test whether Ryanair's 1986 Dublin–London entry could break even, using five sliders
-
 ### What I work with
 
-<p>
-  <img src="https://img.shields.io/badge/Python-1B2A4A?style=flat-square&logo=python&logoColor=F2C14E" alt="Python">
-  <img src="https://img.shields.io/badge/SQL-1B2A4A?style=flat-square" alt="SQL">
-  <img src="https://img.shields.io/badge/Databricks-1B2A4A?style=flat-square&logo=databricks&logoColor=F2C14E" alt="Databricks">
-  <img src="https://img.shields.io/badge/JavaScript-1B2A4A?style=flat-square&logo=javascript&logoColor=F2C14E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML-1B2A4A?style=flat-square&logo=html5&logoColor=F2C14E" alt="HTML">
-  <img src="https://img.shields.io/badge/D3.js-1B2A4A?style=flat-square&logo=d3dotjs&logoColor=F2C14E" alt="D3.js">
-  <img src="https://img.shields.io/badge/Streamlit-1B2A4A?style=flat-square&logo=streamlit&logoColor=F2C14E" alt="Streamlit">
-</p>
-
-<p align="center"><sub>It usually starts with a question I was supposed to leave alone.</sub></p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"><br>
+<img src="https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"><br>
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks"><br>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"><br>
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"><br>
+<img src="https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge&logo=d3dotjs&logoColor=white" alt="D3.js"><br>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
