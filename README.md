@@ -1,6 +1,6 @@
 <p align="center">
-  <img src="./akinodew-wind-and-waves.gif" width="100%"
-       alt="A white hijab ripples in the wind above a misty coast at dawn">
+  <img src="./Quiet Bay at Golden Dawn.png" width="100%"
+       alt="Quiet Bay at Golden Dawn">
 </p>
 
 <h1 align="center">∞ DewPoint Analytics ∞</h1>
