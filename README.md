@@ -13,12 +13,10 @@
   PhD-bound 🎓
 </p>
 
-<p align="center">
-  <a href="https://github.com/DewPoint-Analytics/hexlah"><img src="https://img.shields.io/badge/Explore_Hexlah-E8933A?style=for-the-badge" alt="Explore Hexlah"></a>
-  <a href="https://github.com/DewPoint-Analytics/coffee-strategy-app"><img src="https://img.shields.io/badge/Coffee_Strategy_App-C8702A?style=for-the-badge" alt="Coffee Strategy App"></a>
-  <a href="https://github.com/DewPoint-Analytics?tab=repositories"><img src="https://img.shields.io/badge/All_Projects-6B5B95?style=for-the-badge" alt="All projects"></a>
-  <a href="https://akinodew.github.io"><img src="https://img.shields.io/badge/Website-1B2A4A?style=for-the-badge" alt="Website"></a>
-</p>
+<a href="https://github.com/DewPoint-Analytics/hexlah"><img src="https://img.shields.io/badge/Explore_Hexlah-F2A541?style=for-the-badge" alt="Explore Hexlah"></a>
+<a href="https://github.com/DewPoint-Analytics/coffee-strategy-app"><img src="https://img.shields.io/badge/Coffee_Strategy_App-E07A3F?style=for-the-badge" alt="Coffee Strategy App"></a>
+<a href="https://github.com/DewPoint-Analytics?tab=repositories"><img src="https://img.shields.io/badge/All_Projects-B5527A?style=for-the-badge" alt="All Projects"></a>
+<a href="https://akinodew.github.io"><img src="https://img.shields.io/badge/Website-3D3B6E?style=for-the-badge" alt="Website"></a>
 
 ---
 
