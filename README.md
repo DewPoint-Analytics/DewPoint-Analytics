@@ -6,7 +6,7 @@
   <img src="DewPoint-Analytics.gif" alt="INFINITE" width="100%">
 </p>
 
-<h1 align="center">∞ DewPoint Analytics ∞</h1>
+
 
 <p align="center">
   <b>I make data playable.</b><br>
