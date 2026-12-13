@@ -6,7 +6,7 @@
   <img src="Quiet%20Bay%20at%20Golden%20Dawn.png" alt="Quiet bay at golden dawn" width="100%">
 </p>
 
-<h1 align="center">∞ DewPoint Analytics ∞</h1>
+<h1 align="center">DewPoint Analytics</h1>
 
 <p align="center">
   <b>I make data playable.</b><br>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://akinodew.github.io"><img src="https://img.shields.io/badge/View_my_portfolio_→-E07A3F?style=for-the-badge" alt="View my portfolio"></a>
+  <a href="https://akinodew.github.io"><img src="https://img.shields.io/badge/View_my_portfolio_→-6B8E23?style=for-the-badge" alt="View my portfolio"></a>
 </p>
 
 ---
